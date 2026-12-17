@@ -1,37 +1,30 @@
-# Professional Portfolio
+# Flask Portfolio (Legacy)
 
-A minimal, high-performance portfolio website built with **Python (Flask)**, **HTML5**, and **Vanilla CSS**.
+> [!NOTE]
+> **Archived / Legacy Repository:** This project has been superseded by [muthukrishnan-portfolio](https://github.com/krishna-tech1/muthukrishnan-portfolio).
 
-## Features
-- **Responsive Design**: Looks great on mobile and desktop.
-- **Glassmorphism**: Modern UI design trends.
-- **Smooth Scrolling**: Enhanced user experience.
-- **Easy Customization**: Edit the HTML to add your content.
+Earlier minimal personal portfolio built with **Python (Flask)**, **HTML5**, and **Vanilla CSS**.
 
-## Setup Instructions
+## Tech Stack
 
-### 1. Prerequisites
-Python is required. (It has been installed on your system).
+- Python & Flask
+- HTML5 & Jinja2 Templates
+- Vanilla CSS & JavaScript
 
-**IMPORTANT**: If you just installed Python, **restart VS Code** or your terminal for it to be recognized.
+## Project Structure
 
-### 2. Install Dependencies
-Open your terminal in this folder and run:
+- `app.py` — Flask server and route handler
+- `templates/` — HTML templates
+- `static/` — CSS, scripts, and assets
+
+## Getting Started
+
 ```bash
-pip install -r requirements.txt
-```
-
-### 3. Run the Application
-Start the local server:
-```bash
+git clone https://github.com/krishna-tech1/flask-portfolio-legacy.git
+cd flask-portfolio-legacy && pip install -r requirements.txt
 python app.py
 ```
 
-### 4. View Portfolio
-Open your browser and navigate to:
-[http://127.0.0.1:5000](http://127.0.0.1:5000)
+## License
 
-## Customization
-- **Content**: Edit `templates/index.html`.
-- **Styles**: Edit `static/css/style.css`.
-- **Logic**: Edit `app.py` for backend features.
+Licensed under the [MIT License](./LICENSE).
